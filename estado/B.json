@@ -1,7 +1,7 @@
 {
  "conta": "B",
- "gerado_em_utc": "2026-12-02T14:50:30+00:00",
- "gerado_em_lisboa": "2026-12-02T14:50:30",
+ "gerado_em_utc": "2026-12-02T14:55:31+00:00",
+ "gerado_em_lisboa": "2026-12-02T14:55:31",
  "pasta": "/Users/SergioAssuncao/quantbot/v6_final_B",
  "config": {
   "ALPACA_URL": "https://paper-api.alpaca.markets",
@@ -49,46 +49,46 @@
  },
  "log": {
   "existe": true,
-  "tamanho_kb": 75439,
+  "tamanho_kb": 75495,
   "ultimos_ciclos": [
-   "cycle=637 aborted=warming_up_4min cands=0 sigs=0 buys=0/0 managed=0 partials=0 fulls=0 errs=0 (0.4s)",
    "cycle=638 aborted=warming_up_9min cands=0 sigs=0 buys=0/0 managed=0 partials=0 fulls=0 errs=0 (0.4s)",
    "cycle=639 aborted=None cands=464 sigs=6 buys=0/0 managed=6 partials=0 fulls=0 errs=0 (40.4s)",
-   "cycle=640 aborted=None cands=476 sigs=6 buys=0/0 managed=6 partials=0 fulls=0 errs=0 (40.5s)"
+   "cycle=640 aborted=None cands=476 sigs=6 buys=0/0 managed=6 partials=0 fulls=0 errs=0 (40.5s)",
+   "cycle=641 aborted=None cands=467 sigs=5 buys=0/0 managed=6 partials=0 fulls=0 errs=0 (7.1s)"
   ],
   "n_ciclos_no_log": 265,
-  "ciclo_medio_s": 20.4,
+  "ciclo_medio_s": 17.8,
   "ciclo_max_s": 40.5,
   "n_erros": 0,
   "ultimos_erros": [],
   "funil_hoje": {
-   "reversao: sem fraqueza suficiente": 541,
-   "reversao: estrutura fraca": 376,
-   "risk reject": 4,
-   "sizing qty=0": 2,
-   "reversao: RSI alto": 1
+   "reversao: sem fraqueza suficiente": 810,
+   "reversao: estrutura fraca": 564,
+   "risk reject": 6,
+   "sizing qty=0": 3,
+   "reversao: RSI alto": 2
   },
   "regime": "REGIME: SPY 737.90 vs MM200 731.86 -> BULL (compra)",
   "ultimos_sinais_reversao": [
+   "EBAY REVERSAO OK: px 108.98 | SMA20 118.50 (2.48 ATR abaixo) | SMA200 106.63 | RSI 25.3 | ATR 3.52%",
    "WST REVERSAO OK: px 369.51 | SMA20 398.24 (2.73 ATR abaixo) | SMA200 329.24 | RSI 23.7 | ATR 2.84%",
-   "HAS REVERSAO OK: px 110.70 | SMA20 116.61 (2.00 ATR abaixo) | SMA200 93.72 | RSI 30.0 | ATR 2.67%",
-   "GDDY REVERSAO OK: px 101.50 | SMA20 108.64 (2.01 ATR abaixo) | SMA200 92.93 | RSI 28.1 | ATR 3.50%"
+   "HAS REVERSAO OK: px 110.70 | SMA20 116.61 (2.00 ATR abaixo) | SMA200 93.72 | RSI 30.0 | ATR 2.67%"
   ]
  },
  "alpaca": {
   "conta": "PA3O**QPO",
-  "equity": 9670.09,
+  "equity": 9670.33,
   "cash": 7956.67,
   "pct_desde_10k": -3.3,
   "trading_blocked": false,
   "refs": {
-   "SPY": 740.29,
-   "QQQ": 668.61,
-   "QLD": 75.05
+   "SPY": 740.79,
+   "QQQ": 668.72,
+   "QLD": 75.66
   },
   "n_posicoes": 6,
   "investido_pct": 17.7,
-  "aberto_usd": 1.76,
+  "aberto_usd": 2.13,
   "posicoes": [
    {
     "peak": 278.06,
@@ -97,21 +97,21 @@
     "sym": "VEEV",
     "qty": 1.0,
     "entrada": 278.06,
-    "atual": 269.29,
-    "pnl": -8.77,
-    "pnl_pct": -3.15,
-    "notional": 269.0
+    "atual": 270.43,
+    "pnl": -7.63,
+    "pnl_pct": -2.75,
+    "notional": 270.0
    },
    {
     "peak": 147.51,
     "entry_atr_pct": 0.060293823205526086,
-    "dias": 27,
+    "dias": 28,
     "sym": "SHOP",
     "qty": 1.0,
     "entrada": 147.51,
-    "atual": 142.92,
-    "pnl": -4.59,
-    "pnl_pct": -3.11,
+    "atual": 142.77,
+    "pnl": -4.74,
+    "pnl_pct": -3.21,
     "notional": 143.0
    },
    {
@@ -121,10 +121,10 @@
     "sym": "NTAP",
     "qty": 1.0,
     "entrada": 176.1,
-    "atual": 174.63,
-    "pnl": -1.47,
-    "pnl_pct": -0.83,
-    "notional": 175.0
+    "atual": 173.41,
+    "pnl": -2.69,
+    "pnl_pct": -1.53,
+    "notional": 173.0
    },
    {
     "peak": 179.47,
@@ -133,22 +133,10 @@
     "sym": "IT",
     "qty": 1.0,
     "entrada": 179.47,
-    "atual": 182.49,
-    "pnl": 3.02,
-    "pnl_pct": 1.68,
-    "notional": 182.0
-   },
-   {
-    "peak": 93.28,
-    "entry_atr_pct": 0.0250703311787732,
-    "dias": 0,
-    "sym": "MDT",
-    "qty": 6.0,
-    "entrada": 93.28,
-    "atual": 94.32,
-    "pnl": 6.24,
-    "pnl_pct": 1.11,
-    "notional": 566.0
+    "atual": 183.2,
+    "pnl": 3.73,
+    "pnl_pct": 2.08,
+    "notional": 183.0
    },
    {
     "peak": 370.68,
@@ -157,17 +145,29 @@
     "sym": "WST",
     "qty": 1.0,
     "entrada": 370.68,
-    "atual": 378.01,
-    "pnl": 7.33,
-    "pnl_pct": 1.98,
-    "notional": 378.0
+    "atual": 377.24,
+    "pnl": 6.56,
+    "pnl_pct": 1.77,
+    "notional": 377.0
+   },
+   {
+    "peak": 93.28,
+    "entry_atr_pct": 0.0250703311787732,
+    "dias": 0,
+    "sym": "MDT",
+    "qty": 6.0,
+    "entrada": 93.28,
+    "atual": 94.43,
+    "pnl": 6.9,
+    "pnl_pct": 1.23,
+    "notional": 567.0
    }
   ],
   "stops_idade": [
    {
     "sym": "SHOP",
-    "dias": 27,
-    "expira_em": 63
+    "dias": 28,
+    "expira_em": 62
    }
   ],
   "STOPS_A_EXPIRAR": [],
@@ -767,8 +767,8 @@
    "n_abertos": 2,
    "n_sem_dados": 0,
    "real": 103.32,
-   "bot": -212.75,
-   "diferenca": 316.07,
+   "bot": -212.03,
+   "diferenca": 315.35,
    "casos": [
     {
      "sym": "DELL",
@@ -927,8 +927,8 @@
      "atr_pct": 0.017112503852455024,
      "pico_piso": null,
      "estado": "aberto",
-     "preco": 668.23,
-     "pnl_bot": -36.03,
+     "preco": 668.46,
+     "pnl_bot": -35.8,
      "dias_seguidos": 23
     },
     {
@@ -980,14 +980,14 @@
      "atr_pct": 0.05685453841961398,
      "pico_piso": null,
      "estado": "aberto",
-     "preco": 182.21,
-     "pnl_bot": 23.41,
+     "preco": 182.7,
+     "pnl_bot": 23.9,
      "dias_seguidos": 1,
      "piso": 181.1
     }
    ]
   },
-  "realizado_usd": -331.67,
+  "realizado_usd": -331.8,
   "realizado_fifo": -331.46,
   "win_rate_pct": 44
  },
