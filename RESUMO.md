@@ -2,27 +2,27 @@
 
 ## Conta A **<-- POSICOES SEM STOP: CRWD, DDOG, DELL, FTNT, HPE, MRNA, NTAP, PANW, RVTY, VEEV**
 
-- gerado: 2026-12-02T12:45:21 (Lisboa)
+- gerado: 2026-12-02T13:00:22 (Lisboa)
 - processo vivo: True (pid 1360)
-- equity: 8536.98  (-14.63% desde 10k) | cash 173.52 | investido 98.0%
-- posicoes: 10 | aberto -319.79 USD | ordens 0
-- fechos: 48 | realizado -1143.23 USD | win 50%
+- equity: 8545.78  (-14.54% desde 10k) | cash 173.52 | investido 98.0%
+- posicoes: 10 | aberto -311.42 USD | ordens 0
+- fechos: 48 | realizado -1142.8 USD | win 50%
 - ciclo medio: 39.6s (max 178.8s) | erros no log: 0
 
 ## Conta B
 
-- gerado: 2026-12-02T12:45:29 (Lisboa)
+- gerado: 2026-12-02T13:00:31 (Lisboa)
 - processo vivo: True (pid 1360)
-- equity: 9648.68  (-3.51% desde 10k) | cash 7956.67 | investido 17.5%
-- posicoes: 6 | aberto -19.49 USD | ordens 6
+- equity: 9650.48  (-3.5% desde 10k) | cash 7956.67 | investido 17.6%
+- posicoes: 6 | aberto -17.69 USD | ordens 6
 - fechos: 25 | realizado -331.83 USD | win 44%
 - ciclo medio: 16.0s (max 37.0s) | erros no log: 0
 
 ## Conta C **<-- POSICOES SEM STOP: SPY**
 
-- gerado: 2026-12-02T12:45:35 (Lisboa)
+- gerado: 2026-12-02T13:00:37 (Lisboa)
 - processo vivo: False (pid -)
-- equity: 9810.29  (-1.9% desde 10k) | cash 1674.47 | investido 82.9%
-- posicoes: 1 | aberto -264.65 USD | ordens 0
+- equity: 9804.68  (-1.95% desde 10k) | cash 1674.47 | investido 82.9%
+- posicoes: 1 | aberto -270.26 USD | ordens 0
 - fechos: 11 | realizado 74.94 USD | win 27%
 - ciclo medio: 210.6s (max 469.2s) | erros no log: 0
