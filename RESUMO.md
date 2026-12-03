@@ -2,34 +2,34 @@
 
 ## Conta A **<-- POSICOES SEM STOP: HPE, HUM, IQV, MPC, NTAP, VLO**
 
-- gerado: 2026-12-03T15:20:27 (Lisboa)
+- gerado: 2026-12-03T15:25:22 (Lisboa)
 - processo vivo: True (pid 1360)
-- equity: 9143.08  (-8.57% desde 10k) | cash 3930.79 | investido 57.0%
-- posicoes: 6 | aberto -113.33 USD | ordens 0
-- fechos: 77 | realizado -743.59 USD | win 69%
+- equity: 9139.03  (-8.61% desde 10k) | cash 3930.79 | investido 57.0%
+- posicoes: 6 | aberto -117.37 USD | ordens 0
+- fechos: 77 | realizado -743.6 USD | win 69%
 - ciclo medio: 39.6s (max 178.8s) | erros no log: 0
 
 ## Conta B
 
-- gerado: 2026-12-03T15:20:36 (Lisboa)
+- gerado: 2026-12-03T15:25:31 (Lisboa)
 - processo vivo: True (pid 1360)
-- equity: 9640.26  (-3.6% desde 10k) | cash 7648.87 | investido 20.7%
-- posicoes: 7 | aberto -42.77 USD | ordens 8
-- fechos: 26 | realizado -316.97 USD | win 46%
-- ciclo medio: 18.2s (max 39.0s) | erros no log: 0
+- equity: 9639.67  (-3.6% desde 10k) | cash 7648.87 | investido 20.7%
+- posicoes: 7 | aberto -43.27 USD | ordens 8
+- fechos: 26 | realizado -317.06 USD | win 46%
+- ciclo medio: 17.2s (max 39.0s) | erros no log: 0
 
 Funil de hoje:
-  - reversao: sem fraqueza suficiente: 2291
-  - reversao: estrutura fraca: 1520
-  - risk reject: 24
-  - reversao: RSI alto: 14
-  - sizing qty=0: 8
+  - reversao: sem fraqueza suficiente: 2586
+  - reversao: estrutura fraca: 1712
+  - risk reject: 27
+  - reversao: RSI alto: 16
+  - sizing qty=0: 9
 
 ## Conta C **<-- POSICOES SEM STOP: SPY**
 
-- gerado: 2026-12-03T15:20:42 (Lisboa)
+- gerado: 2026-12-03T15:25:38 (Lisboa)
 - processo vivo: False (pid -)
-- equity: 9771.19  (-2.29% desde 10k) | cash 1674.47 | investido 82.9%
-- posicoes: 1 | aberto -304.36 USD | ordens 0
-- fechos: 11 | realizado 75.55 USD | win 27%
+- equity: 9763.43  (-2.37% desde 10k) | cash 1674.47 | investido 82.9%
+- posicoes: 1 | aberto -311.18 USD | ordens 0
+- fechos: 11 | realizado 74.61 USD | win 27%
 - ciclo medio: 210.6s (max 469.2s) | erros no log: 0
