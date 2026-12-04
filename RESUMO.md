@@ -2,21 +2,21 @@
 
 ## Conta A **<-- POSICOES SEM STOP: BBY, HPE, HUM, IQV, MPC, NTAP, PSX, VLO, ZBRA**
 
-- gerado: 2026-12-04T17:40:21 (Lisboa)
+- gerado: 2026-12-04T17:45:21 (Lisboa)
 - processo vivo: True (pid 1360)
-- equity: 9157.53  (-8.42% desde 10k) | cash 1166.51 | investido 87.3%
-- posicoes: 9 | aberto -145.71 USD | ordens 0
-- fechos: 80 | realizado -696.76 USD | win 70%
+- equity: 9174.85  (-8.25% desde 10k) | cash 1166.51 | investido 87.3%
+- posicoes: 9 | aberto -128.07 USD | ordens 0
+- fechos: 80 | realizado -697.08 USD | win 70%
 - ciclo medio: 39.6s (max 178.8s) | erros no log: 0
 
 ## Conta B
 
-- gerado: 2026-12-04T17:40:30 (Lisboa)
+- gerado: 2026-12-04T17:45:29 (Lisboa)
 - processo vivo: True (pid 1360)
-- equity: 9657.3  (-3.43% desde 10k) | cash 8089.19 | investido 16.2%
-- posicoes: 5 | aberto -8.52 USD | ordens 5
+- equity: 9659.82  (-3.4% desde 10k) | cash 8089.19 | investido 16.3%
+- posicoes: 5 | aberto -6.0 USD | ordens 5
 - fechos: 28 | realizado -334.18 USD | win 46%
-- ciclo medio: 16.2s (max 39.8s) | erros no log: 0
+- ciclo medio: 15.9s (max 39.8s) | erros no log: 0
 
 Funil de hoje:
   - reversao: sem fraqueza suficiente: 4085
@@ -27,9 +27,9 @@ Funil de hoje:
 
 ## Conta C **<-- POSICOES SEM STOP: SPY, SPY270115C00765000, SPY270115C00775000, SPY270115P00670000, SPY270115P00680000**
 
-- gerado: 2026-12-04T17:40:36 (Lisboa)
+- gerado: 2026-12-04T17:45:35 (Lisboa)
 - processo vivo: False (pid -)
-- equity: 9679.65  (-3.2% desde 10k) | cash 1907.37 | investido 96.9%
-- posicoes: 5 | aberto -393.24 USD | ordens 0
-- fechos: 11 | realizado 72.89 USD | win 27%
+- equity: 9691.72  (-3.08% desde 10k) | cash 1907.37 | investido 96.5%
+- posicoes: 5 | aberto -383.01 USD | ordens 0
+- fechos: 11 | realizado 74.73 USD | win 27%
 - ciclo medio: 210.6s (max 469.2s) | erros no log: 0
