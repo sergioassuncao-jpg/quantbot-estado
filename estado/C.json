@@ -1,7 +1,7 @@
 {
  "conta": "C",
- "gerado_em_utc": "2026-12-07T17:40:34+00:00",
- "gerado_em_lisboa": "2026-12-07T17:40:34",
+ "gerado_em_utc": "2026-12-07T17:45:52+00:00",
+ "gerado_em_lisboa": "2026-12-07T17:45:52",
  "pasta": "/Users/SergioAssuncao/quantbot/v6_final_C",
  "config": {
   "ALPACA_URL": "https://paper-api.alpaca.markets",
@@ -26,7 +26,7 @@
   "vivo": false,
   "metodo": "idade do log",
   "n_processos_bot": 1,
-  "log_idade_s": 2972029
+  "log_idade_s": 2972348
  },
  "codigo": {
   "sentinels": {
@@ -66,17 +66,637 @@
   "funil_hoje": {}
  },
  "alpaca": {
-  "erro": "ConnectionError: HTTPSConnectionPool(host='paper-api.alpaca.markets', port=443): Max retries exceeded with url: /v2/account (Caused by NewConnectionError('<urllib3.con"
+  "conta": "PA3O**KVJ",
+  "equity": 9581.49,
+  "cash": 1907.25,
+  "pct_desde_10k": -4.19,
+  "trading_blocked": false,
+  "refs": {
+   "SPY": 719.89,
+   "QQQ": 642.85,
+   "QLD": 69.61
+  },
+  "n_posicoes": 5,
+  "investido_pct": 100.4,
+  "aberto_usd": -493.23,
+  "posicoes": [
+   {
+    "peak": null,
+    "entry_atr_pct": null,
+    "dias": null,
+    "sym": "SPY",
+    "qty": 11.0,
+    "entrada": 763.68,
+    "atual": 719.84,
+    "pnl": -482.23,
+    "pnl_pct": -5.74,
+    "notional": 7918.0
+   },
+   {
+    "peak": null,
+    "entry_atr_pct": null,
+    "dias": null,
+    "sym": "SPY270115P00680000",
+    "qty": -1.0,
+    "entrada": 5.21,
+    "atual": 7.77,
+    "pnl": -256.0,
+    "pnl_pct": -49.14,
+    "notional": 777.0
+   },
+   {
+    "peak": null,
+    "entry_atr_pct": null,
+    "dias": null,
+    "sym": "SPY270115C00775000",
+    "qty": 1.0,
+    "entrada": 1.49,
+    "atual": 0.95,
+    "pnl": -54.0,
+    "pnl_pct": -36.24,
+    "notional": 95.0
+   },
+   {
+    "peak": null,
+    "entry_atr_pct": null,
+    "dias": null,
+    "sym": "SPY270115C00765000",
+    "qty": -1.0,
+    "entrada": 2.92,
+    "atual": 1.95,
+    "pnl": 97.0,
+    "pnl_pct": 33.22,
+    "notional": 195.0
+   },
+   {
+    "peak": null,
+    "entry_atr_pct": null,
+    "dias": null,
+    "sym": "SPY270115P00670000",
+    "qty": 1.0,
+    "entrada": 4.31,
+    "atual": 6.33,
+    "pnl": 202.0,
+    "pnl_pct": 46.87,
+    "notional": 633.0
+   }
+  ],
+  "stops_idade": [],
+  "STOPS_A_EXPIRAR": [],
+  "n_ordens_abertas": 0,
+  "stops": {},
+  "STOP_QTY_ERRADA": [],
+  "a_sair": [],
+  "POSICOES_SEM_STOP": [
+   "SPY",
+   "SPY270115C00765000",
+   "SPY270115C00775000",
+   "SPY270115P00670000",
+   "SPY270115P00680000"
+  ],
+  "limits_abertos": [],
+  "n_fills_total": 36,
+  "ultimos_fills": [
+   {
+    "ts": "2026-12-04 16:05:11",
+    "sym": "SPY270115C00775000",
+    "side": "buy",
+    "qty": 1.0,
+    "preco": 1.49
+   },
+   {
+    "ts": "2026-12-04 16:05:11",
+    "sym": "SPY270115P00670000",
+    "side": "buy",
+    "qty": 1.0,
+    "preco": 4.31
+   },
+   {
+    "ts": "2026-12-04 16:05:11",
+    "sym": "SPY270115C00765000",
+    "side": "sell_short",
+    "qty": 1.0,
+    "preco": 2.92
+   },
+   {
+    "ts": "2026-12-04 16:05:11",
+    "sym": "SPY270115P00680000",
+    "side": "sell_short",
+    "qty": 1.0,
+    "preco": 5.21
+   },
+   {
+    "ts": "2026-12-01 16:54:42",
+    "sym": "SPY261218C00806000",
+    "side": "sell",
+    "qty": 1.0,
+    "preco": 0.06,
+    "via": "MANUAL"
+   },
+   {
+    "ts": "2026-12-01 16:54:42",
+    "sym": "SPY261218P00703000",
+    "side": "buy",
+    "qty": 1.0,
+    "preco": 2.76
+   },
+   {
+    "ts": "2026-12-01 16:54:42",
+    "sym": "SPY261218C00796000",
+    "side": "buy",
+    "qty": 1.0,
+    "preco": 0.12
+   },
+   {
+    "ts": "2026-12-01 16:54:42",
+    "sym": "SPY261218P00695000",
+    "side": "sell",
+    "qty": 1.0,
+    "preco": 2.07,
+    "via": "MANUAL"
+   },
+   {
+    "ts": "2026-11-04 14:35:57",
+    "sym": "SPY",
+    "side": "buy",
+    "qty": 2.0,
+    "preco": 763.97
+   },
+   {
+    "ts": "2026-11-04 14:35:42",
+    "sym": "SPY",
+    "side": "buy",
+    "qty": 1.0,
+    "preco": 764.01
+   },
+   {
+    "ts": "2026-11-04 14:35:05",
+    "sym": "SPY",
+    "side": "buy",
+    "qty": 1.0,
+    "preco": 763.4
+   },
+   {
+    "ts": "2026-11-04 14:34:09",
+    "sym": "SPY",
+    "side": "buy",
+    "qty": 2.0,
+    "preco": 763.15
+   },
+   {
+    "ts": "2026-11-04 14:33:49",
+    "sym": "SPY",
+    "side": "buy",
+    "qty": 2.0,
+    "preco": 763.23
+   },
+   {
+    "ts": "2026-11-04 14:32:19",
+    "sym": "SPY",
+    "side": "buy",
+    "qty": 3.0,
+    "preco": 764.12
+   },
+   {
+    "ts": "2026-11-03 16:05:07",
+    "sym": "SPY261218P00703000",
+    "side": "sell_short",
+    "qty": 1.0,
+    "preco": 5.25
+   },
+   {
+    "ts": "2026-11-03 16:05:07",
+    "sym": "SPY261218C00806000",
+    "side": "buy",
+    "qty": 1.0,
+    "preco": 1.57
+   },
+   {
+    "ts": "2026-11-03 16:05:07",
+    "sym": "SPY261218C00796000",
+    "side": "sell_short",
+    "qty": 1.0,
+    "preco": 2.86
+   },
+   {
+    "ts": "2026-11-03 16:05:07",
+    "sym": "SPY261218P00695000",
+    "side": "buy",
+    "qty": 1.0,
+    "preco": 4.58
+   },
+   {
+    "ts": "2026-10-30 13:32:34",
+    "sym": "INTC",
+    "side": "sell",
+    "qty": 1.0,
+    "preco": 67.16,
+    "via": "STOP"
+   },
+   {
+    "ts": "2026-10-30 13:32:09",
+    "sym": "INTC",
+    "side": "sell",
+    "qty": 1.0,
+    "preco": 67.15,
+    "via": "STOP"
+   },
+   {
+    "ts": "2026-10-29 19:06:17",
+    "sym": "NVDA",
+    "side": "sell",
+    "qty": 1.0,
+    "preco": 212.83,
+    "via": "MANUAL"
+   },
+   {
+    "ts": "2026-10-29 19:06:16",
+    "sym": "NVDA",
+    "side": "sell",
+    "qty": 1.0,
+    "preco": 212.81,
+    "via": "MANUAL"
+   },
+   {
+    "ts": "2026-10-29 19:06:12",
+    "sym": "HOOD",
+    "side": "sell",
+    "qty": 1.0,
+    "preco": 90.39,
+    "via": "MANUAL"
+   },
+   {
+    "ts": "2026-10-29 19:06:12",
+    "sym": "HOOD",
+    "side": "sell",
+    "qty": 1.0,
+    "preco": 90.39,
+    "via": "MANUAL"
+   },
+   {
+    "ts": "2026-10-29 13:32:53",
+    "sym": "QQQ",
+    "side": "sell",
+    "qty": 1.0,
+    "preco": 714.15,
+    "via": "MANUAL"
+   }
+  ],
+  "n_fechos": 11,
+  "fechos": [
+   {
+    "sym": "APH",
+    "entrada_em": "2026-10-27",
+    "saida_em": "2026-10-28",
+    "qty": 3.0,
+    "preco_e": 76.9,
+    "preco_s": 81.68,
+    "pnl": 14.34,
+    "via": "STOP"
+   },
+   {
+    "sym": "APH",
+    "entrada_em": "2026-10-27",
+    "saida_em": "2026-10-28",
+    "qty": 1.0,
+    "preco_e": 76.9,
+    "preco_s": 81.68,
+    "pnl": 4.78,
+    "via": "STOP"
+   },
+   {
+    "sym": "QQQ",
+    "entrada_em": "2026-10-26",
+    "saida_em": "2026-10-29",
+    "qty": 1.0,
+    "preco_e": 708.39,
+    "preco_s": 714.15,
+    "pnl": 5.76,
+    "via": "MANUAL"
+   },
+   {
+    "sym": "HOOD",
+    "entrada_em": "2026-10-20",
+    "saida_em": "2026-10-29",
+    "qty": 1.0,
+    "preco_e": 97.22,
+    "preco_s": 90.39,
+    "pnl": -6.83,
+    "via": "MANUAL"
+   },
+   {
+    "sym": "HOOD",
+    "entrada_em": "2026-10-20",
+    "saida_em": "2026-10-29",
+    "qty": 1.0,
+    "preco_e": 97.22,
+    "preco_s": 90.39,
+    "pnl": -6.83,
+    "via": "MANUAL"
+   },
+   {
+    "sym": "NVDA",
+    "entrada_em": "2026-10-26",
+    "saida_em": "2026-10-29",
+    "qty": 1.0,
+    "preco_e": 215.49,
+    "preco_s": 212.81,
+    "pnl": -2.68,
+    "via": "MANUAL"
+   },
+   {
+    "sym": "NVDA",
+    "entrada_em": "2026-10-26",
+    "saida_em": "2026-10-29",
+    "qty": 1.0,
+    "preco_e": 215.52,
+    "preco_s": 212.83,
+    "pnl": -2.69,
+    "via": "MANUAL"
+   },
+   {
+    "sym": "INTC",
+    "entrada_em": "2026-10-16",
+    "saida_em": "2026-10-30",
+    "qty": 1.0,
+    "preco_e": 92.83,
+    "preco_s": 67.15,
+    "pnl": -25.68,
+    "via": "STOP"
+   },
+   {
+    "sym": "INTC",
+    "entrada_em": "2026-10-16",
+    "saida_em": "2026-10-30",
+    "qty": 1.0,
+    "preco_e": 92.83,
+    "preco_s": 67.16,
+    "pnl": -25.67,
+    "via": "STOP"
+   },
+   {
+    "sym": "SPY261218P00695000",
+    "entrada_em": "2026-11-03",
+    "saida_em": "2026-12-01",
+    "qty": 1.0,
+    "preco_e": 4.58,
+    "preco_s": 2.07,
+    "pnl": -2.51,
+    "via": "MANUAL"
+   },
+   {
+    "sym": "SPY261218C00806000",
+    "entrada_em": "2026-11-03",
+    "saida_em": "2026-12-01",
+    "qty": 1.0,
+    "preco_e": 1.57,
+    "preco_s": 0.06,
+    "pnl": -1.51,
+    "via": "MANUAL"
+   }
+  ],
+  "n_fechos_manuais": 7,
+  "realizado_manual_fifo": -17.29,
+  "fechos_manuais": [
+   {
+    "sym": "QQQ",
+    "entrada_em": "2026-10-26",
+    "saida_em": "2026-10-29",
+    "qty": 1.0,
+    "preco_e": 708.39,
+    "preco_s": 714.15,
+    "pnl": 5.76,
+    "via": "MANUAL"
+   },
+   {
+    "sym": "HOOD",
+    "entrada_em": "2026-10-20",
+    "saida_em": "2026-10-29",
+    "qty": 1.0,
+    "preco_e": 97.22,
+    "preco_s": 90.39,
+    "pnl": -6.83,
+    "via": "MANUAL"
+   },
+   {
+    "sym": "HOOD",
+    "entrada_em": "2026-10-20",
+    "saida_em": "2026-10-29",
+    "qty": 1.0,
+    "preco_e": 97.22,
+    "preco_s": 90.39,
+    "pnl": -6.83,
+    "via": "MANUAL"
+   },
+   {
+    "sym": "NVDA",
+    "entrada_em": "2026-10-26",
+    "saida_em": "2026-10-29",
+    "qty": 1.0,
+    "preco_e": 215.49,
+    "preco_s": 212.81,
+    "pnl": -2.68,
+    "via": "MANUAL"
+   },
+   {
+    "sym": "NVDA",
+    "entrada_em": "2026-10-26",
+    "saida_em": "2026-10-29",
+    "qty": 1.0,
+    "preco_e": 215.52,
+    "preco_s": 212.83,
+    "pnl": -2.69,
+    "via": "MANUAL"
+   },
+   {
+    "sym": "SPY261218P00695000",
+    "entrada_em": "2026-11-03",
+    "saida_em": "2026-12-01",
+    "qty": 1.0,
+    "preco_e": 4.58,
+    "preco_s": 2.07,
+    "pnl": -2.51,
+    "via": "MANUAL"
+   },
+   {
+    "sym": "SPY261218C00806000",
+    "entrada_em": "2026-11-03",
+    "saida_em": "2026-12-01",
+    "qty": 1.0,
+    "preco_e": 1.57,
+    "preco_s": 0.06,
+    "pnl": -1.51,
+    "via": "MANUAL"
+   }
+  ],
+  "contrafactual": {
+   "versao": "CONTRAFACTUAL_MANUAL_v2",
+   "alvo": "sma20",
+   "piso_frac": 0.9,
+   "n": 7,
+   "n_fechados": 5,
+   "n_abertos": 0,
+   "n_sem_dados": 0,
+   "real": -13.27,
+   "bot": -137.0,
+   "diferenca": 123.73,
+   "casos": [
+    {
+     "sym": "HOOD",
+     "entrada_em": "2026-10-20",
+     "saida_em": "2026-10-29",
+     "qty": 1.0,
+     "preco_e": 97.22,
+     "preco_s": 90.39,
+     "pnl_real": -6.83,
+     "stop": 74.64,
+     "atr_pct": 0.05810071580318744,
+     "pico_piso": null,
+     "estado": "fechado",
+     "preco": 73.89,
+     "pnl_bot": -23.33,
+     "dias_seguidos": 11,
+     "dia": "2026-11-16",
+     "motivo": "STOP"
+    },
+    {
+     "sym": "HOOD",
+     "entrada_em": "2026-10-20",
+     "saida_em": "2026-10-29",
+     "qty": 1.0,
+     "preco_e": 97.22,
+     "preco_s": 90.39,
+     "pnl_real": -6.83,
+     "stop": 74.64,
+     "atr_pct": 0.05810071580318744,
+     "pico_piso": null,
+     "estado": "fechado",
+     "preco": 73.89,
+     "pnl_bot": -23.33,
+     "dias_seguidos": 11,
+     "dia": "2026-11-16",
+     "motivo": "STOP"
+    },
+    {
+     "sym": "NVDA",
+     "entrada_em": "2026-10-26",
+     "saida_em": "2026-10-29",
+     "qty": 1.0,
+     "preco_e": 215.49,
+     "preco_s": 212.81,
+     "pnl_real": -2.68,
+     "stop": 191.74,
+     "atr_pct": 0.028203149329108942,
+     "pico_piso": null,
+     "estado": "fechado",
+     "preco": 191.74,
+     "pnl_bot": -23.75,
+     "dias_seguidos": 5,
+     "dia": "2026-11-05",
+     "motivo": "STOP"
+    },
+    {
+     "sym": "NVDA",
+     "entrada_em": "2026-10-26",
+     "saida_em": "2026-10-29",
+     "qty": 1.0,
+     "preco_e": 215.52,
+     "preco_s": 212.83,
+     "pnl_real": -2.69,
+     "stop": 191.74,
+     "atr_pct": 0.028203149329108942,
+     "pico_piso": null,
+     "estado": "fechado",
+     "preco": 191.74,
+     "pnl_bot": -23.78,
+     "dias_seguidos": 5,
+     "dia": "2026-11-05",
+     "motivo": "STOP"
+    },
+    {
+     "sym": "QQQ",
+     "entrada_em": "2026-10-26",
+     "saida_em": "2026-10-29",
+     "qty": 1.0,
+     "preco_e": 708.39,
+     "preco_s": 714.15,
+     "pnl_real": 5.76,
+     "stop": null,
+     "atr_pct": 0.01713875933923931,
+     "pico_piso": null,
+     "estado": "fechado",
+     "preco": 665.58,
+     "pnl_bot": -42.81,
+     "dias_seguidos": 22,
+     "piso": 674.74,
+     "dia": "2026-12-02",
+     "motivo": "PISO"
+    },
+    {
+     "sym": "SPY261218C00806000",
+     "entrada_em": "2026-11-03",
+     "saida_em": "2026-12-01",
+     "qty": 1.0,
+     "preco_e": 1.57,
+     "preco_s": 0.06,
+     "pnl_real": -1.51,
+     "stop": null,
+     "atr_pct": null,
+     "pico_piso": null,
+     "estado": "por_simular",
+     "erro": "invalid symbol: SPY261218C00806000"
+    },
+    {
+     "sym": "SPY261218P00695000",
+     "entrada_em": "2026-11-03",
+     "saida_em": "2026-12-01",
+     "qty": 1.0,
+     "preco_e": 4.58,
+     "preco_s": 2.07,
+     "pnl_real": -2.51,
+     "stop": null,
+     "atr_pct": null,
+     "pico_piso": null,
+     "estado": "por_simular",
+     "erro": "invalid symbol: SPY261218P00695000"
+    }
+   ]
+  },
+  "realizado_usd": 74.72,
+  "realizado_fifo": -49.52,
+  "win_rate_pct": 27
  },
  "estrategia": {
   "tipo": "iron_condor",
   "base": {
    "data": "2026-11-03",
    "equity_base": 9954.38,
-   "pnl_usd": -9954.38,
-   "pct": -100.0
+   "pnl_usd": -372.89,
+   "pct": -3.75,
+   "SPY_pct": -4.47
   },
-  "condor": null,
+  "condor": {
+   "venc": "2027-01-15",
+   "dias": 39,
+   "n": 1,
+   "credito_usd": 233.0,
+   "custo_fechar_usd": 244.0,
+   "pnl_usd": -11.0,
+   "alvo_usd": 116.5,
+   "zona": [
+    680.0,
+    765.0
+   ],
+   "perda_max_usd": 767.0,
+   "limites": [
+    670.0,
+    775.0
+   ],
+   "sub": "SPY",
+   "px_sub": 719.89,
+   "dentro": true,
+   "pos_zona_pct": 47.0
+  },
   "script": {
    "ultimo_dia": null,
    "ultima_acao": null,
