@@ -1,7 +1,7 @@
 {
  "conta": "B",
- "gerado_em_utc": "2026-12-07T16:25:31+00:00",
- "gerado_em_lisboa": "2026-12-07T16:25:31",
+ "gerado_em_utc": "2026-12-07T16:30:31+00:00",
+ "gerado_em_lisboa": "2026-12-07T16:30:31",
  "pasta": "/Users/SergioAssuncao/quantbot/v6_final_B",
  "config": {
   "ALPACA_URL": "https://paper-api.alpaca.markets",
@@ -49,15 +49,15 @@
  },
  "log": {
   "existe": true,
-  "tamanho_kb": 85255,
+  "tamanho_kb": 85260,
   "ultimos_ciclos": [
-   "cycle=2093 aborted=None cands=470 sigs=0 buys=0/0 managed=5 partials=0 fulls=0 errs=0 (4.1s)",
    "cycle=2094 aborted=None cands=482 sigs=0 buys=0/0 managed=5 partials=0 fulls=0 errs=0 (4.1s)",
    "cycle=2095 aborted=None cands=472 sigs=0 buys=0/0 managed=5 partials=0 fulls=0 errs=0 (33.4s)",
-   "cycle=2096 aborted=None cands=470 sigs=0 buys=0/0 managed=5 partials=0 fulls=0 errs=0 (4.0s)"
+   "cycle=2096 aborted=None cands=470 sigs=0 buys=0/0 managed=5 partials=0 fulls=0 errs=0 (4.0s)",
+   "cycle=2097 aborted=None cands=468 sigs=0 buys=0/0 managed=5 partials=0 fulls=0 errs=0 (4.1s)"
   ],
   "n_ciclos_no_log": 1125,
-  "ciclo_medio_s": 15.5,
+  "ciclo_medio_s": 15.0,
   "ciclo_max_s": 36.7,
   "n_erros": 0,
   "ultimos_erros": [],
@@ -71,18 +71,18 @@
  },
  "alpaca": {
   "conta": "PA3O**QPO",
-  "equity": 9677.22,
+  "equity": 9676.08,
   "cash": 8089.17,
-  "pct_desde_10k": -3.23,
+  "pct_desde_10k": -3.24,
   "trading_blocked": false,
   "refs": {
-   "SPY": 721.01,
-   "QQQ": 643.55,
-   "QLD": 70.0
+   "SPY": 720.44,
+   "QQQ": 642.89,
+   "QLD": 69.81
   },
   "n_posicoes": 5,
   "investido_pct": 16.4,
-  "aberto_usd": 11.35,
+  "aberto_usd": 10.3,
   "posicoes": [
    {
     "peak": 176.1,
@@ -91,10 +91,10 @@
     "sym": "NTAP",
     "qty": 1.0,
     "entrada": 176.1,
-    "atual": 172.64,
-    "pnl": -3.46,
-    "pnl_pct": -1.97,
-    "notional": 173.0
+    "atual": 171.96,
+    "pnl": -4.14,
+    "pnl_pct": -2.35,
+    "notional": 172.0
    },
    {
     "peak": 370.68,
@@ -103,9 +103,9 @@
     "sym": "WST",
     "qty": 1.0,
     "entrada": 370.68,
-    "atual": 371.37,
-    "pnl": 0.69,
-    "pnl_pct": 0.19,
+    "atual": 371.29,
+    "pnl": 0.61,
+    "pnl_pct": 0.17,
     "notional": 371.0
    },
    {
@@ -115,22 +115,10 @@
     "sym": "MDT",
     "qty": 6.0,
     "entrada": 93.28,
-    "atual": 93.91,
-    "pnl": 3.78,
-    "pnl_pct": 0.68,
-    "notional": 563.0
-   },
-   {
-    "peak": 147.51,
-    "entry_atr_pct": 0.060293823205526086,
-    "dias": 33,
-    "sym": "SHOP",
-    "qty": 1.0,
-    "entrada": 147.51,
-    "atual": 152.49,
-    "pnl": 4.98,
-    "pnl_pct": 3.38,
-    "notional": 152.0
+    "atual": 93.97,
+    "pnl": 4.14,
+    "pnl_pct": 0.74,
+    "notional": 564.0
    },
    {
     "peak": 107.553333,
@@ -139,10 +127,22 @@
     "sym": "EBAY",
     "qty": 3.0,
     "entrada": 107.55,
-    "atual": 109.34,
-    "pnl": 5.36,
-    "pnl_pct": 1.66,
-    "notional": 328.0
+    "atual": 109.12,
+    "pnl": 4.7,
+    "pnl_pct": 1.46,
+    "notional": 327.0
+   },
+   {
+    "peak": 147.51,
+    "entry_atr_pct": 0.060293823205526086,
+    "dias": 33,
+    "sym": "SHOP",
+    "qty": 1.0,
+    "entrada": 147.51,
+    "atual": 152.5,
+    "pnl": 4.99,
+    "pnl_pct": 3.38,
+    "notional": 152.0
    }
   ],
   "stops_idade": [
@@ -757,8 +757,8 @@
    "n_abertos": 2,
    "n_sem_dados": 0,
    "real": 118.2,
-   "bot": -224.43,
-   "diferenca": 342.63,
+   "bot": -228.02,
+   "diferenca": 346.22,
    "casos": [
     {
      "sym": "DELL",
@@ -917,8 +917,8 @@
      "atr_pct": 0.017112503852455024,
      "pico_piso": null,
      "estado": "aberto",
-     "preco": 643.65,
-     "pnl_bot": -60.61,
+     "preco": 642.66,
+     "pnl_bot": -61.6,
      "dias_seguidos": 26
     },
     {
@@ -989,13 +989,13 @@
      "atr_pct": 0.03497709246760921,
      "pico_piso": null,
      "estado": "aberto",
-     "preco": 102.32,
-     "pnl_bot": 13.32,
+     "preco": 101.67,
+     "pnl_bot": 10.72,
      "dias_seguidos": 3
     }
    ]
   },
-  "realizado_usd": -334.13,
+  "realizado_usd": -334.22,
   "realizado_fifo": -333.78,
   "win_rate_pct": 46
  },
