@@ -1,7 +1,7 @@
 {
  "conta": "B",
- "gerado_em_utc": "2026-12-08T15:10:25+00:00",
- "gerado_em_lisboa": "2026-12-08T15:10:25",
+ "gerado_em_utc": "2026-12-08T15:15:25+00:00",
+ "gerado_em_lisboa": "2026-12-08T15:15:25",
  "pasta": "/Users/SergioAssuncao/quantbot/v6_final_B",
  "config": {
   "ALPACA_URL": "https://paper-api.alpaca.markets",
@@ -49,15 +49,15 @@
  },
  "log": {
   "existe": true,
-  "tamanho_kb": 86215,
+  "tamanho_kb": 86219,
   "ultimos_ciclos": [
-   "cycle=2366 aborted=None cands=469 sigs=0 buys=0/0 managed=5 partials=0 fulls=0 errs=0 (3.9s)",
    "cycle=2367 aborted=None cands=479 sigs=0 buys=0/0 managed=5 partials=0 fulls=0 errs=0 (4.2s)",
    "cycle=2368 aborted=None cands=469 sigs=0 buys=0/0 managed=5 partials=0 fulls=0 errs=0 (35.1s)",
-   "cycle=2369 aborted=None cands=458 sigs=0 buys=0/0 managed=5 partials=0 fulls=0 errs=0 (4.0s)"
+   "cycle=2369 aborted=None cands=458 sigs=0 buys=0/0 managed=5 partials=0 fulls=0 errs=0 (4.0s)",
+   "cycle=2370 aborted=None cands=481 sigs=0 buys=0/0 managed=5 partials=0 fulls=0 errs=0 (4.4s)"
   ],
-  "n_ciclos_no_log": 1380,
-  "ciclo_medio_s": 15.0,
+  "n_ciclos_no_log": 1381,
+  "ciclo_medio_s": 13.9,
   "ciclo_max_s": 39.9,
   "n_erros": 0,
   "ultimos_erros": [],
@@ -71,18 +71,18 @@
  },
  "alpaca": {
   "conta": "PA3O**QPO",
-  "equity": 9675.7,
+  "equity": 9675.27,
   "cash": 8089.17,
-  "pct_desde_10k": -3.24,
+  "pct_desde_10k": -3.25,
   "trading_blocked": false,
   "refs": {
-   "SPY": 722.67,
-   "QQQ": 647.67,
-   "QLD": 70.88
+   "SPY": 721.85,
+   "QQQ": 646.18,
+   "QLD": 70.57
   },
   "n_posicoes": 5,
   "investido_pct": 16.4,
-  "aberto_usd": 9.9,
+  "aberto_usd": 9.35,
   "posicoes": [
    {
     "peak": 176.1,
@@ -91,9 +91,9 @@
     "sym": "NTAP",
     "qty": 1.0,
     "entrada": 176.1,
-    "atual": 176.01,
-    "pnl": -0.09,
-    "pnl_pct": -0.05,
+    "atual": 175.6,
+    "pnl": -0.49,
+    "pnl_pct": -0.28,
     "notional": 176.0
    },
    {
@@ -103,22 +103,10 @@
     "sym": "SHOP",
     "qty": 1.0,
     "entrada": 147.51,
-    "atual": 149.19,
-    "pnl": 1.68,
-    "pnl_pct": 1.14,
-    "notional": 149.0
-   },
-   {
-    "peak": 370.68,
-    "entry_atr_pct": 0.026617255217775807,
-    "dias": 7,
-    "sym": "WST",
-    "qty": 1.0,
-    "entrada": 370.68,
-    "atual": 372.64,
-    "pnl": 1.96,
-    "pnl_pct": 0.53,
-    "notional": 373.0
+    "atual": 148.45,
+    "pnl": 0.94,
+    "pnl_pct": 0.64,
+    "notional": 148.0
    },
    {
     "peak": 107.553333,
@@ -127,21 +115,33 @@
     "sym": "EBAY",
     "qty": 3.0,
     "entrada": 107.55,
-    "atual": 108.29,
-    "pnl": 2.21,
-    "pnl_pct": 0.69,
+    "atual": 108.28,
+    "pnl": 2.18,
+    "pnl_pct": 0.68,
     "notional": 325.0
+   },
+   {
+    "peak": 370.68,
+    "entry_atr_pct": 0.026617255217775807,
+    "dias": 7,
+    "sym": "WST",
+    "qty": 1.0,
+    "entrada": 370.68,
+    "atual": 372.94,
+    "pnl": 2.25,
+    "pnl_pct": 0.61,
+    "notional": 373.0
    },
    {
     "peak": 93.28,
     "entry_atr_pct": 0.0250703311787732,
-    "dias": 6,
+    "dias": 7,
     "sym": "MDT",
     "qty": 6.0,
     "entrada": 93.28,
-    "atual": 93.97,
-    "pnl": 4.14,
-    "pnl_pct": 0.74,
+    "atual": 94.03,
+    "pnl": 4.47,
+    "pnl_pct": 0.8,
     "notional": 564.0
    }
   ],
@@ -757,8 +757,8 @@
    "n_abertos": 2,
    "n_sem_dados": 0,
    "real": 118.2,
-   "bot": -229.01,
-   "diferenca": 347.21,
+   "bot": -228.6,
+   "diferenca": 346.8,
    "casos": [
     {
      "sym": "DELL",
@@ -917,8 +917,8 @@
      "atr_pct": 0.017112503852455024,
      "pico_piso": null,
      "estado": "aberto",
-     "preco": 648.03,
-     "pnl_bot": -56.23,
+     "preco": 646.92,
+     "pnl_bot": -57.34,
      "dias_seguidos": 27
     },
     {
@@ -989,13 +989,13 @@
      "atr_pct": 0.03497709246760921,
      "pico_piso": null,
      "estado": "aberto",
-     "preco": 100.08,
-     "pnl_bot": 4.36,
+     "preco": 100.46,
+     "pnl_bot": 5.88,
      "dias_seguidos": 4
     }
    ]
   },
-  "realizado_usd": -334.2,
+  "realizado_usd": -334.08,
   "realizado_fifo": -333.78,
   "win_rate_pct": 46
  },
