@@ -2,7 +2,7 @@
 
 ## Conta A
 
-- gerado: 2026-12-12T20:00:23 (Lisboa)
+- gerado: 2026-12-12T20:15:22 (Lisboa)
 - processo vivo: True (pid 1360)
 - equity: ?  (?% desde 10k) | cash ? | investido ?%
 - posicoes: ? | aberto ? USD | ordens ?
@@ -11,7 +11,7 @@
 
 ## Conta B
 
-- gerado: 2026-12-12T20:00:39 (Lisboa)
+- gerado: 2026-12-12T20:15:39 (Lisboa)
 - processo vivo: True (pid 1360)
 - equity: ?  (?% desde 10k) | cash ? | investido ?%
 - posicoes: ? | aberto ? USD | ordens ?
@@ -20,7 +20,7 @@
 
 ## Conta C
 
-- gerado: 2026-12-12T20:00:55 (Lisboa)
+- gerado: 2026-12-12T20:15:54 (Lisboa)
 - processo vivo: False (pid -)
 - equity: ?  (?% desde 10k) | cash ? | investido ?%
 - posicoes: ? | aberto ? USD | ordens ?
