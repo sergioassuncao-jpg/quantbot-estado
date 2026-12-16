@@ -2,7 +2,7 @@
 
 ## Conta A **<-- POSICOES SEM STOP: BBY, FDS, GEN, HPE, HUM, MPC, NTAP, PSX, VLO, ZBRA**
 
-- gerado: 2026-12-16T08:45:22 (Lisboa)
+- gerado: 2026-12-16T09:00:22 (Lisboa)
 - processo vivo: True (pid 1360)
 - equity: 8447.29  (-15.53% desde 10k) | cash 182.02 | investido 97.8%
 - posicoes: 10 | aberto -889.61 USD | ordens 0
@@ -11,7 +11,7 @@
 
 ## Conta B
 
-- gerado: 2026-12-16T08:45:29 (Lisboa)
+- gerado: 2026-12-16T09:00:29 (Lisboa)
 - processo vivo: True (pid 1360)
 - equity: 9661.82  (-3.38% desde 10k) | cash 8254.77 | investido 14.6%
 - posicoes: 4 | aberto -22.07 USD | ordens 4
@@ -20,9 +20,9 @@
 
 ## Conta C **<-- POSICOES SEM STOP: SPY, SPY270115C00765000, SPY270115C00775000, SPY270115P00670000, SPY270115P00680000**
 
-- gerado: 2026-12-16T08:45:35 (Lisboa)
+- gerado: 2026-12-16T09:00:34 (Lisboa)
 - processo vivo: False (pid -)
-- equity: 9210.4  (-7.9% desde 10k) | cash 1907.25 | investido 109.7%
-- posicoes: 5 | aberto -864.32 USD | ordens 0
+- equity: 9210.84  (-7.89% desde 10k) | cash 1907.25 | investido 109.7%
+- posicoes: 5 | aberto -863.88 USD | ordens 0
 - fechos: 11 | realizado 74.72 USD | win 27%
 - ciclo medio: 210.6s (max 469.2s) | erros no log: 0
