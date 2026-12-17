@@ -1,7 +1,7 @@
 {
  "conta": "B",
- "gerado_em_utc": "2026-12-17T14:30:30+00:00",
- "gerado_em_lisboa": "2026-12-17T14:30:30",
+ "gerado_em_utc": "2026-12-17T14:35:29+00:00",
+ "gerado_em_lisboa": "2026-12-17T14:35:29",
  "pasta": "/Users/SergioAssuncao/quantbot/v6_final_B",
  "config": {
   "ALPACA_URL": "https://paper-api.alpaca.markets",
@@ -49,59 +49,46 @@
  },
  "log": {
   "existe": true,
-  "tamanho_kb": 89209,
+  "tamanho_kb": 89210,
   "ultimos_ciclos": [
-   "cycle=4942 aborted=market_closed cands=0 sigs=0 buys=0/0 managed=0 partials=0 fulls=0 errs=0 (0.2s)",
    "cycle=4943 aborted=market_closed cands=0 sigs=0 buys=0/0 managed=0 partials=0 fulls=0 errs=0 (0.3s)",
    "cycle=4944 aborted=market_closed cands=0 sigs=0 buys=0/0 managed=0 partials=0 fulls=0 errs=0 (0.3s)",
-   "cycle=4945 aborted=market_closed cands=0 sigs=0 buys=0/0 managed=0 partials=0 fulls=0 errs=0 (0.3s)"
+   "cycle=4945 aborted=market_closed cands=0 sigs=0 buys=0/0 managed=0 partials=0 fulls=0 errs=0 (0.3s)",
+   "cycle=4946 aborted=warming_up_2min cands=0 sigs=0 buys=0/0 managed=0 partials=0 fulls=0 errs=0 (0.4s)"
   ],
-  "n_ciclos_no_log": 2566,
-  "ciclo_medio_nota": "ultimos ciclos com mercado aberto",
-  "ciclo_medio_s": 14.7,
-  "ciclo_max_s": 39.9,
+  "n_ciclos_no_log": 2567,
+  "ciclo_medio_s": 0.4,
+  "ciclo_max_s": 0.4,
   "n_erros": 0,
   "ultimos_erros": [],
   "funil_hoje": {}
  },
  "alpaca": {
   "conta": "PA3O**QPO",
-  "equity": 9668.59,
+  "equity": 9687.6,
   "cash": 8254.77,
-  "pct_desde_10k": -3.31,
+  "pct_desde_10k": -3.12,
   "trading_blocked": false,
   "refs": {
-   "SPY": 705.27,
-   "QQQ": 650.26,
-   "QLD": 71.26
+   "SPY": 706.4,
+   "QQQ": 652.68,
+   "QLD": 71.71
   },
   "n_posicoes": 4,
-  "investido_pct": 14.6,
-  "aberto_usd": -15.3,
+  "investido_pct": 14.8,
+  "aberto_usd": 3.71,
   "posicoes": [
    {
     "peak": 107.553333,
     "entry_atr_pct": 0.03520305167396377,
-    "dias": 13,
+    "dias": 14,
     "sym": "EBAY",
     "qty": 3.0,
     "entrada": 107.55,
-    "atual": 100.12,
-    "pnl": -22.3,
-    "pnl_pct": -6.91,
-    "notional": 300.0
-   },
-   {
-    "peak": 370.68,
-    "entry_atr_pct": 0.026617255217775807,
-    "dias": 15,
-    "sym": "WST",
-    "qty": 1.0,
-    "entrada": 370.68,
-    "atual": 370.16,
-    "pnl": -0.52,
-    "pnl_pct": -0.14,
-    "notional": 370.0
+    "atual": 99.82,
+    "pnl": -23.2,
+    "pnl_pct": -7.19,
+    "notional": 299.0
    },
    {
     "peak": 93.28,
@@ -110,10 +97,10 @@
     "sym": "MDT",
     "qty": 6.0,
     "entrada": 93.28,
-    "atual": 93.42,
-    "pnl": 0.84,
-    "pnl_pct": 0.15,
-    "notional": 561.0
+    "atual": 94.15,
+    "pnl": 5.22,
+    "pnl_pct": 0.93,
+    "notional": 565.0
    },
    {
     "peak": 176.1,
@@ -122,10 +109,22 @@
     "sym": "NTAP",
     "qty": 1.0,
     "entrada": 176.1,
-    "atual": 182.78,
-    "pnl": 6.68,
-    "pnl_pct": 3.79,
-    "notional": 183.0
+    "atual": 186.89,
+    "pnl": 10.79,
+    "pnl_pct": 6.13,
+    "notional": 187.0
+   },
+   {
+    "peak": 370.68,
+    "entry_atr_pct": 0.026617255217775807,
+    "dias": 15,
+    "sym": "WST",
+    "qty": 1.0,
+    "entrada": 370.68,
+    "atual": 381.58,
+    "pnl": 10.9,
+    "pnl_pct": 2.94,
+    "notional": 382.0
    }
   ],
   "stops_idade": [],
@@ -742,8 +741,8 @@
    "n_abertos": 2,
    "n_sem_dados": 0,
    "real": 136.31,
-   "bot": -211.94,
-   "diferenca": 348.25,
+   "bot": -201.99,
+   "diferenca": 338.3,
    "casos": [
     {
      "sym": "DELL",
@@ -902,9 +901,9 @@
      "atr_pct": 0.017112503852455024,
      "pico_piso": null,
      "estado": "aberto",
-     "preco": 639.02,
-     "pnl_bot": -65.24,
-     "dias_seguidos": 33
+     "preco": 652.91,
+     "pnl_bot": -51.35,
+     "dias_seguidos": 34
     },
     {
      "sym": "BE",
@@ -974,9 +973,9 @@
      "atr_pct": 0.03497709246760921,
      "pico_piso": null,
      "estado": "aberto",
-     "preco": 101.58,
-     "pnl_bot": 10.38,
-     "dias_seguidos": 10
+     "preco": 100.6,
+     "pnl_bot": 6.44,
+     "dias_seguidos": 11
     },
     {
      "sym": "SHOP",
