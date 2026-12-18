@@ -1,7 +1,7 @@
 {
  "conta": "C",
- "gerado_em_utc": "2026-12-18T14:40:35+00:00",
- "gerado_em_lisboa": "2026-12-18T14:40:35",
+ "gerado_em_utc": "2026-12-18T14:45:41+00:00",
+ "gerado_em_lisboa": "2026-12-18T14:45:41",
  "pasta": "/Users/SergioAssuncao/quantbot/v6_final_C",
  "config": {
   "ALPACA_URL": "https://paper-api.alpaca.markets",
@@ -50,34 +50,38 @@
  },
  "log": {
   "existe": true,
-  "tamanho_kb": 39251,
+  "tamanho_kb": 39256,
   "ultimos_ciclos": [
-   "cycle=42 aborted=market_closed cands=0 sigs=0 buys=0/0 managed=0 partials=0 fulls=0 errs=0 (0.2s)",
    "cycle=43 aborted=warming_up_1min cands=0 sigs=0 buys=0/0 managed=0 partials=0 fulls=0 errs=0 (0.8s)",
    "cycle=44 aborted=warming_up_5min cands=0 sigs=0 buys=0/0 managed=0 partials=0 fulls=0 errs=0 (0.5s)",
-   "cycle=45 aborted=warming_up_9min cands=0 sigs=0 buys=0/0 managed=0 partials=0 fulls=0 errs=0 (0.4s)"
+   "cycle=45 aborted=warming_up_9min cands=0 sigs=0 buys=0/0 managed=0 partials=0 fulls=0 errs=0 (0.4s)",
+   "cycle=46 aborted=None cands=97 sigs=0 buys=0/0 managed=5 partials=0 fulls=0 errs=0 (51.4s)"
   ],
-  "n_ciclos_no_log": 1771,
-  "ciclo_medio_s": 0.6,
-  "ciclo_max_s": 0.8,
-  "n_erros": 0,
-  "ultimos_erros": [],
+  "n_ciclos_no_log": 1772,
+  "ciclo_medio_s": 13.3,
+  "ciclo_max_s": 51.4,
+  "n_erros": 8,
+  "ultimos_erros": [
+   "2026-12-18 14:42:40 [ERROR] quantbot.core.orders: Stop-only recreate falhou para SPY270115P00670000: stop price must be less than current price",
+   "2026-12-18 14:42:40 [ERROR] quantbot.core.orders: GUARDIAN: SPY270115P00670000 recuperação FALHOU — AINDA NAKED!",
+   "2026-12-18 14:42:40 [ERROR] quantbot.core.orders: GUARDIAN: SPY270115P00680000 com posicao NEGATIVA (-1.0) - nao poe stop de venda"
+  ],
   "funil_hoje": {}
  },
  "alpaca": {
   "conta": "PA3O**KVJ",
-  "equity": 9649.21,
+  "equity": 9671.91,
   "cash": 1907.25,
-  "pct_desde_10k": -3.51,
+  "pct_desde_10k": -3.28,
   "trading_blocked": false,
   "refs": {
-   "SPY": 716.35,
-   "QQQ": 665.47,
-   "QLD": 74.35
+   "SPY": 718.05,
+   "QQQ": 667.39,
+   "QLD": 74.58
   },
   "n_posicoes": 5,
-  "investido_pct": 89.8,
-  "aberto_usd": -426.06,
+  "investido_pct": 89.4,
+  "aberto_usd": -403.03,
   "posicoes": [
    {
     "peak": null,
@@ -86,10 +90,10 @@
     "sym": "SPY",
     "qty": 11.0,
     "entrada": 763.68,
-    "atual": 716.31,
-    "pnl": -521.06,
-    "pnl_pct": -6.2,
-    "notional": 7879.0
+    "atual": 718.04,
+    "pnl": -502.03,
+    "pnl_pct": -5.98,
+    "notional": 7898.0
    },
    {
     "peak": null,
@@ -98,10 +102,10 @@
     "sym": "SPY270115P00670000",
     "qty": 1.0,
     "entrada": 4.31,
-    "atual": 3.02,
-    "pnl": -129.0,
-    "pnl_pct": -29.93,
-    "notional": 302.0
+    "atual": 2.82,
+    "pnl": -149.0,
+    "pnl_pct": -34.57,
+    "notional": 282.0
    },
    {
     "peak": null,
@@ -110,10 +114,10 @@
     "sym": "SPY270115C00775000",
     "qty": 1.0,
     "entrada": 1.49,
-    "atual": 0.22,
-    "pnl": -127.0,
-    "pnl_pct": -85.23,
-    "notional": 22.0
+    "atual": 0.24,
+    "pnl": -125.0,
+    "pnl_pct": -83.89,
+    "notional": 24.0
    },
    {
     "peak": null,
@@ -122,10 +126,10 @@
     "sym": "SPY270115P00680000",
     "qty": -1.0,
     "entrada": 5.21,
-    "atual": 4.1,
-    "pnl": 111.0,
-    "pnl_pct": 21.3,
-    "notional": 410.0
+    "atual": 3.82,
+    "pnl": 139.0,
+    "pnl_pct": 26.68,
+    "notional": 382.0
    },
    {
     "peak": null,
@@ -134,10 +138,10 @@
     "sym": "SPY270115C00765000",
     "qty": -1.0,
     "entrada": 2.92,
-    "atual": 0.52,
-    "pnl": 240.0,
-    "pnl_pct": 82.19,
-    "notional": 52.0
+    "atual": 0.58,
+    "pnl": 234.0,
+    "pnl_pct": 80.14,
+    "notional": 58.0
    }
   ],
   "stops_idade": [],
@@ -661,7 +665,7 @@
     }
    ]
   },
-  "realizado_usd": 75.27,
+  "realizado_usd": 74.94,
   "realizado_fifo": -49.52,
   "win_rate_pct": 27
  },
@@ -670,17 +674,17 @@
   "base": {
    "data": "2026-11-03",
    "equity_base": 9954.38,
-   "pnl_usd": -305.17,
-   "pct": -3.07,
-   "SPY_pct": -4.94
+   "pnl_usd": -282.47,
+   "pct": -2.84,
+   "SPY_pct": -4.71
   },
   "condor": {
    "venc": "2027-01-15",
    "dias": 28,
    "n": 1,
    "credito_usd": 233.0,
-   "custo_fechar_usd": 138.0,
-   "pnl_usd": 95.0,
+   "custo_fechar_usd": 134.0,
+   "pnl_usd": 99.0,
    "alvo_usd": 116.5,
    "zona": [
     680.0,
@@ -692,9 +696,9 @@
     775.0
    ],
    "sub": "SPY",
-   "px_sub": 716.35,
+   "px_sub": 718.05,
    "dentro": true,
-   "pos_zona_pct": 43.0
+   "pos_zona_pct": 45.0
   },
   "script": {
    "ultimo_dia": null,
