@@ -1,7 +1,7 @@
 {
  "conta": "C",
- "gerado_em_utc": "2026-12-18T15:00:36+00:00",
- "gerado_em_lisboa": "2026-12-18T15:00:36",
+ "gerado_em_utc": "2026-12-18T15:05:38+00:00",
+ "gerado_em_lisboa": "2026-12-18T15:05:38",
  "pasta": "/Users/SergioAssuncao/quantbot/v6_final_C",
  "config": {
   "ALPACA_URL": "https://paper-api.alpaca.markets",
@@ -50,38 +50,38 @@
  },
  "log": {
   "existe": true,
-  "tamanho_kb": 39268,
+  "tamanho_kb": 39270,
   "ultimos_ciclos": [
-   "cycle=47 aborted=None cands=97 sigs=0 buys=0/0 managed=5 partials=0 fulls=1 errs=0 (35.0s)",
    "cycle=48 aborted=None cands=99 sigs=0 buys=0/0 managed=5 partials=0 fulls=0 errs=0 (17.2s)",
    "cycle=49 aborted=None cands=99 sigs=0 buys=0/0 managed=5 partials=0 fulls=1 errs=0 (17.6s)",
-   "cycle=50 aborted=None cands=99 sigs=0 buys=0/0 managed=5 partials=0 fulls=0 errs=0 (20.4s)"
+   "cycle=50 aborted=None cands=99 sigs=0 buys=0/0 managed=5 partials=0 fulls=0 errs=0 (20.4s)",
+   "cycle=51 aborted=None cands=99 sigs=0 buys=0/0 managed=2 partials=0 fulls=0 errs=0 (33.7s)"
   ],
-  "n_ciclos_no_log": 1776,
-  "ciclo_medio_s": 17.9,
+  "n_ciclos_no_log": 1777,
+  "ciclo_medio_s": 19.7,
   "ciclo_max_s": 51.4,
-  "n_erros": 37,
+  "n_erros": 41,
   "ultimos_erros": [
-   "2026-12-18 14:58:55 [ERROR] quantbot.core.bot_loop: UNINTENDED SHORT SPY270115P00680000 qty=-1.0000 — a cobrir via BUY (classe CCL)",
-   "2026-12-18 14:58:56 [ERROR] quantbot.core.bot_loop: SHORT COBERTO SPY270115P00680000 qty=-1.0000 → flat (reason=EMERGENCY)",
-   "2026-12-18 14:58:56 [ERROR] quantbot.core.bot_loop: RECONCILE QTY MISMATCH (2 symbols): SPY270115P00680000: alpaca=-1.0000 internal=+1.0000 (diff=-2.0000) | SPY"
+   "2026-12-18 15:02:40 [ERROR] quantbot.core.orders: GUARDIAN: SPY270115C00775000 recuperação FALHOU — AINDA NAKED!",
+   "2026-12-18 15:02:41 [ERROR] quantbot.core.orders: Stop-only recreate falhou para SPY270115P00670000: stop price must be less than current price",
+   "2026-12-18 15:02:41 [ERROR] quantbot.core.orders: GUARDIAN: SPY270115P00670000 recuperação FALHOU — AINDA NAKED!"
   ],
   "funil_hoje": {}
  },
  "alpaca": {
   "conta": "PA3O**KVJ",
-  "equity": 9669.47,
+  "equity": 9670.47,
   "cash": 9379.47,
-  "pct_desde_10k": -3.31,
+  "pct_desde_10k": -3.3,
   "trading_blocked": false,
   "refs": {
-   "SPY": 718.86,
-   "QQQ": 667.27,
-   "QLD": 74.73
+   "SPY": 718.0,
+   "QQQ": 665.51,
+   "QLD": 74.38
   },
   "n_posicoes": 2,
   "investido_pct": 3.0,
-  "aberto_usd": -288.0,
+  "aberto_usd": -289.0,
   "posicoes": [
    {
     "peak": null,
@@ -90,10 +90,10 @@
     "sym": "SPY270115P00670000",
     "qty": 1.0,
     "entrada": 4.31,
-    "atual": 2.69,
-    "pnl": -162.0,
-    "pnl_pct": -37.59,
-    "notional": 269.0
+    "atual": 2.71,
+    "pnl": -160.0,
+    "pnl_pct": -37.12,
+    "notional": 271.0
    },
    {
     "peak": null,
@@ -102,10 +102,10 @@
     "sym": "SPY270115C00775000",
     "qty": 1.0,
     "entrada": 1.49,
-    "atual": 0.23,
-    "pnl": -126.0,
-    "pnl_pct": -84.56,
-    "notional": 23.0
+    "atual": 0.2,
+    "pnl": -129.0,
+    "pnl_pct": -86.58,
+    "notional": 20.0
    }
   ],
   "stops_idade": [],
@@ -634,7 +634,7 @@
     }
    ]
   },
-  "realizado_usd": -42.53,
+  "realizado_usd": -40.53,
   "realizado_fifo": -546.71,
   "win_rate_pct": 25
  },
@@ -643,9 +643,9 @@
   "base": {
    "data": "2026-11-03",
    "equity_base": 9954.38,
-   "pnl_usd": -284.91,
-   "pct": -2.86,
-   "SPY_pct": -4.61
+   "pnl_usd": -283.91,
+   "pct": -2.85,
+   "SPY_pct": -4.72
   },
   "condor": null,
   "script": {
