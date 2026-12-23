@@ -1,7 +1,7 @@
 {
  "conta": "B",
- "gerado_em_utc": "2026-12-23T16:00:31+00:00",
- "gerado_em_lisboa": "2026-12-23T16:00:31",
+ "gerado_em_utc": "2026-12-23T16:05:29+00:00",
+ "gerado_em_lisboa": "2026-12-23T16:05:29",
  "pasta": "/Users/SergioAssuncao/quantbot/v6_final_B",
  "config": {
   "ALPACA_URL": "https://paper-api.alpaca.markets",
@@ -25,7 +25,7 @@
   "vivo": false,
   "metodo": "idade do log",
   "n_processos_bot": 0,
-  "log_idade_s": 258378
+  "log_idade_s": 258676
  },
  "codigo": {
   "sentinels": {
@@ -66,29 +66,79 @@
  },
  "alpaca": {
   "conta": "PA3O**QPO",
-  "equity": 9675.08,
-  "cash": 9675.08,
-  "pct_desde_10k": -3.25,
+  "equity": 9674.46,
+  "cash": 8726.93,
+  "pct_desde_10k": -3.26,
   "trading_blocked": false,
   "refs": {
-   "SPY": 728.86,
-   "QQQ": 670.93,
+   "SPY": 729.19,
+   "QQQ": 671.39,
    "QLD": 75.68
   },
-  "n_posicoes": 0,
-  "investido_pct": 0.0,
-  "aberto_usd": 0,
-  "posicoes": [],
+  "n_posicoes": 1,
+  "investido_pct": 9.8,
+  "aberto_usd": -0.62,
+  "posicoes": [
+   {
+    "peak": null,
+    "entry_atr_pct": null,
+    "dias": null,
+    "sym": "A",
+    "qty": 5.1962,
+    "entrada": 182.47,
+    "atual": 182.35,
+    "pnl": -0.62,
+    "pnl_pct": -0.07,
+    "notional": 948.0
+   }
+  ],
   "stops_idade": [],
   "STOPS_A_EXPIRAR": [],
-  "n_ordens_abertas": 10,
+  "n_ordens_abertas": 9,
   "stops": {},
   "STOP_QTY_ERRADA": [],
   "a_sair": [],
-  "POSICOES_SEM_STOP": [],
+  "POSICOES_SEM_STOP": [
+   "A"
+  ],
   "limits_abertos": [],
-  "n_fills_total": 71,
+  "n_fills_total": 76,
   "ultimos_fills": [
+   {
+    "ts": "2026-12-23 16:03:32",
+    "sym": "A",
+    "side": "buy",
+    "qty": 0.1962,
+    "preco": 182.47
+   },
+   {
+    "ts": "2026-12-23 16:03:32",
+    "sym": "A",
+    "side": "buy",
+    "qty": 1.0,
+    "preco": 182.47
+   },
+   {
+    "ts": "2026-12-23 16:03:31",
+    "sym": "A",
+    "side": "buy",
+    "qty": 1.0,
+    "preco": 182.47
+   },
+   {
+    "ts": "2026-12-23 16:03:30",
+    "sym": "A",
+    "side": "buy",
+    "qty": 2.0,
+    "preco": 182.47
+   },
+   {
+    "ts": "2026-12-23 16:03:30",
+    "sym": "A",
+    "side": "buy",
+    "qty": 1.0,
+    "preco": 182.47
+   },
    {
     "ts": "2026-12-21 19:13:52",
     "sym": "MDT",
@@ -242,43 +292,6 @@
     "qty": 3.0,
     "preco": 91.82,
     "via": "STOP"
-   },
-   {
-    "ts": "2026-11-20 17:02:01",
-    "sym": "CSCO",
-    "side": "sell",
-    "qty": 1.0,
-    "preco": 91.82,
-    "via": "STOP"
-   },
-   {
-    "ts": "2026-11-19 14:45:09",
-    "sym": "VEEV",
-    "side": "buy",
-    "qty": 1.0,
-    "preco": 278.06
-   },
-   {
-    "ts": "2026-11-19 14:41:49",
-    "sym": "IT",
-    "side": "buy",
-    "qty": 1.0,
-    "preco": 179.47
-   },
-   {
-    "ts": "2026-11-17 15:30:36",
-    "sym": "SMCI",
-    "side": "sell",
-    "qty": 5.0,
-    "preco": 24.19,
-    "via": "STOP"
-   },
-   {
-    "ts": "2026-11-16 15:04:17",
-    "sym": "NTAP",
-    "side": "buy",
-    "qty": 1.0,
-    "preco": 176.1
    }
   ],
   "n_fechos": 34,
@@ -727,8 +740,8 @@
    "n_abertos": 6,
    "n_sem_dados": 0,
    "real": 112.34,
-   "bot": -186.39,
-   "diferenca": 298.73,
+   "bot": -185.97,
+   "diferenca": 298.31,
    "casos": [
     {
      "sym": "DELL",
@@ -887,8 +900,8 @@
      "atr_pct": 0.017112503852455024,
      "pico_piso": null,
      "estado": "aberto",
-     "preco": 670.88,
-     "pnl_bot": -33.38,
+     "preco": 671.42,
+     "pnl_bot": -32.84,
      "dias_seguidos": 38
     },
     {
@@ -959,8 +972,8 @@
      "atr_pct": 0.03497709246760921,
      "pico_piso": null,
      "estado": "aberto",
-     "preco": 105.15,
-     "pnl_bot": 24.64,
+     "preco": 105.11,
+     "pnl_bot": 24.46,
      "dias_seguidos": 15,
      "piso": 105.75
     },
@@ -995,8 +1008,8 @@
      "atr_pct": 0.03520305167396377,
      "pico_piso": null,
      "estado": "aberto",
-     "preco": 98.56,
-     "pnl_bot": -18.28,
+     "preco": 98.66,
+     "pnl_bot": -18.08,
      "dias_seguidos": 2
     },
     {
@@ -1011,8 +1024,8 @@
      "atr_pct": 0.03520305167396377,
      "pico_piso": null,
      "estado": "aberto",
-     "preco": 98.56,
-     "pnl_bot": -8.7,
+     "preco": 98.66,
+     "pnl_bot": -8.6,
      "dias_seguidos": 2
     },
     {
@@ -1027,8 +1040,8 @@
      "atr_pct": 0.0250703311787732,
      "pico_piso": null,
      "estado": "aberto",
-     "preco": 93.13,
-     "pnl_bot": -0.9,
+     "preco": 93.09,
+     "pnl_bot": -1.14,
      "dias_seguidos": 2
     },
     {
