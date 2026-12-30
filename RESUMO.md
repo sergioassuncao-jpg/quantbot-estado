@@ -2,7 +2,7 @@
 
 ## Conta A **<-- POSICOES SEM STOP: ADP, AJG, ALLE, BBY, BDX, FDS, LH, MPC, ROP, VLTO**
 
-- gerado: 2026-12-30T23:00:22 (Lisboa)
+- gerado: 2026-12-30T23:15:22 (Lisboa)
 - processo vivo: False (pid -)
 - equity: 9259.79  (-7.4% desde 10k) | cash 185.51 | investido 98.0%
 - posicoes: 10 | aberto -185.57 USD | ordens 0
@@ -11,7 +11,7 @@
 
 ## Conta B **<-- POSICOES SEM STOP: BBY, MPC**
 
-- gerado: 2026-12-30T23:00:28 (Lisboa)
+- gerado: 2026-12-30T23:15:29 (Lisboa)
 - processo vivo: False (pid -)
 - equity: 9700.58  (-2.99% desde 10k) | cash 7808.28 | investido 19.5%
 - posicoes: 2 | aberto -4.0 USD | ordens 0
@@ -20,7 +20,7 @@
 
 ## Conta C **<-- POSICOES SEM STOP: SPY270115C00775000, SPY270115P00670000**
 
-- gerado: 2026-12-30T23:00:36 (Lisboa)
+- gerado: 2026-12-30T23:15:37 (Lisboa)
 - processo vivo: False (pid -)
 - equity: 9439.26  (-5.61% desde 10k) | cash 9379.26 | investido 0.6%
 - posicoes: 2 | aberto -520.0 USD | ordens 0
