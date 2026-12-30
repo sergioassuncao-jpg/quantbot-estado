@@ -1,7 +1,7 @@
 {
  "conta": "B",
- "gerado_em_utc": "2026-12-30T15:20:30+00:00",
- "gerado_em_lisboa": "2026-12-30T15:20:30",
+ "gerado_em_utc": "2026-12-30T15:25:29+00:00",
+ "gerado_em_lisboa": "2026-12-30T15:25:29",
  "pasta": "/Users/SergioAssuncao/quantbot/v6_final_B",
  "config": {
   "ALPACA_URL": "https://paper-api.alpaca.markets",
@@ -25,7 +25,7 @@
   "vivo": false,
   "metodo": "idade do log",
   "n_processos_bot": 0,
-  "log_idade_s": 860776
+  "log_idade_s": 861076
  },
  "codigo": {
   "sentinels": {
@@ -66,18 +66,18 @@
  },
  "alpaca": {
   "conta": "PA3O**QPO",
-  "equity": 9703.63,
-  "cash": 6842.12,
-  "pct_desde_10k": -2.96,
+  "equity": 9702.49,
+  "cash": 7808.28,
+  "pct_desde_10k": -2.98,
   "trading_blocked": false,
   "refs": {
-   "SPY": 736.32,
-   "QQQ": 676.11,
-   "QLD": 76.66
+   "SPY": 736.05,
+   "QQQ": 676.18,
+   "QLD": 76.75
   },
-  "n_posicoes": 3,
-  "investido_pct": 29.5,
-  "aberto_usd": 17.06,
+  "n_posicoes": 2,
+  "investido_pct": 19.5,
+  "aberto_usd": -2.29,
   "posicoes": [
    {
     "peak": null,
@@ -86,10 +86,10 @@
     "sym": "MPC",
     "qty": 2.514986737,
     "entrada": 377.0,
-    "atual": 375.25,
-    "pnl": -4.4,
-    "pnl_pct": -0.46,
-    "notional": 944.0
+    "atual": 375.1,
+    "pnl": -4.78,
+    "pnl_pct": -0.5,
+    "notional": 943.0
    },
    {
     "peak": null,
@@ -98,22 +98,10 @@
     "sym": "BBY",
     "qty": 9.989883022,
     "entrada": 94.91,
-    "atual": 95.38,
-    "pnl": 4.64,
-    "pnl_pct": 0.49,
-    "notional": 953.0
-   },
-   {
-    "peak": null,
-    "entry_atr_pct": null,
-    "dias": null,
-    "sym": "FDS",
-    "qty": 3.073320151,
-    "entrada": 308.51,
-    "atual": 313.98,
-    "pnl": 16.83,
-    "pnl_pct": 1.77,
-    "notional": 965.0
+    "atual": 95.16,
+    "pnl": 2.49,
+    "pnl_pct": 0.26,
+    "notional": 951.0
    }
   ],
   "stops_idade": [],
@@ -124,12 +112,27 @@
   "a_sair": [],
   "POSICOES_SEM_STOP": [
    "BBY",
-   "FDS",
    "MPC"
   ],
   "limits_abertos": [],
-  "n_fills_total": 85,
+  "n_fills_total": 87,
   "ultimos_fills": [
+   {
+    "ts": "2026-12-30 15:24:58",
+    "sym": "FDS",
+    "side": "sell",
+    "qty": 0.073320151,
+    "preco": 314.37,
+    "via": "MANUAL"
+   },
+   {
+    "ts": "2026-12-30 15:24:58",
+    "sym": "FDS",
+    "side": "sell",
+    "qty": 3.0,
+    "preco": 314.37,
+    "via": "MANUAL"
+   },
    {
     "ts": "2026-12-29 20:52:12",
     "sym": "BBY",
@@ -300,45 +303,10 @@
     "side": "buy",
     "qty": 1.0,
     "preco": 107.26
-   },
-   {
-    "ts": "2026-12-03 14:31:27",
-    "sym": "EBAY",
-    "side": "buy",
-    "qty": 2.0,
-    "preco": 107.7
-   },
-   {
-    "ts": "2026-12-02 15:48:46",
-    "sym": "GDDY",
-    "side": "sell",
-    "qty": 4.0,
-    "preco": 102.71,
-    "via": "MANUAL"
    }
   ],
-  "n_fechos": 36,
+  "n_fechos": 38,
   "fechos": [
-   {
-    "sym": "INTC",
-    "entrada_em": "2026-10-16",
-    "saida_em": "2026-10-30",
-    "qty": 1.0,
-    "preco_e": 93.46,
-    "preco_s": 65.94,
-    "pnl": -27.52,
-    "via": "STOP"
-   },
-   {
-    "sym": "BE",
-    "entrada_em": "2026-10-21",
-    "saida_em": "2026-10-30",
-    "qty": 1.0,
-    "preco_e": 233.19,
-    "preco_s": 201.81,
-    "pnl": -31.38,
-    "via": "MANUAL"
-   },
    {
     "sym": "ARM",
     "entrada_em": "2026-10-16",
@@ -568,10 +536,30 @@
     "preco_s": 184.69,
     "pnl": 0.44,
     "via": "MANUAL"
+   },
+   {
+    "sym": "FDS",
+    "entrada_em": "2026-12-29",
+    "saida_em": "2026-12-30",
+    "qty": 3.0,
+    "preco_e": 308.51,
+    "preco_s": 314.37,
+    "pnl": 17.58,
+    "via": "MANUAL"
+   },
+   {
+    "sym": "FDS",
+    "entrada_em": "2026-12-29",
+    "saida_em": "2026-12-30",
+    "qty": 0.07332015099999989,
+    "preco_e": 308.51,
+    "preco_s": 314.37,
+    "pnl": 0.43,
+    "via": "MANUAL"
    }
   ],
-  "n_fechos_manuais": 20,
-  "realizado_manual_fifo": 123.88,
+  "n_fechos_manuais": 22,
+  "realizado_manual_fifo": 141.89,
   "fechos_manuais": [
    {
     "sym": "DELL",
@@ -772,19 +760,39 @@
     "preco_s": 184.69,
     "pnl": 0.44,
     "via": "MANUAL"
+   },
+   {
+    "sym": "FDS",
+    "entrada_em": "2026-12-29",
+    "saida_em": "2026-12-30",
+    "qty": 3.0,
+    "preco_e": 308.51,
+    "preco_s": 314.37,
+    "pnl": 17.58,
+    "via": "MANUAL"
+   },
+   {
+    "sym": "FDS",
+    "entrada_em": "2026-12-29",
+    "saida_em": "2026-12-30",
+    "qty": 0.07332015099999989,
+    "preco_e": 308.51,
+    "preco_s": 314.37,
+    "pnl": 0.43,
+    "via": "MANUAL"
    }
   ],
   "contrafactual": {
    "versao": "CONTRAFACTUAL_MANUAL_v2",
    "alvo": "atr:2.0",
    "piso_frac": 0.9,
-   "n": 20,
+   "n": 22,
    "n_fechados": 15,
-   "n_abertos": 5,
+   "n_abertos": 7,
    "n_sem_dados": 0,
-   "real": 123.88,
-   "bot": -165.9,
-   "diferenca": 289.78,
+   "real": 141.89,
+   "bot": -152.0,
+   "diferenca": 293.89,
    "casos": [
     {
      "sym": "DELL",
@@ -943,8 +951,8 @@
      "atr_pct": 0.017112503852455024,
      "pico_piso": null,
      "estado": "aberto",
-     "preco": 676.03,
-     "pnl_bot": -28.23,
+     "preco": 676.77,
+     "pnl_bot": -27.49,
      "dias_seguidos": 42
     },
     {
@@ -1053,8 +1061,8 @@
      "atr_pct": 0.03520305167396377,
      "pico_piso": null,
      "estado": "aberto",
-     "preco": 97.69,
-     "pnl_bot": -20.01,
+     "preco": 97.81,
+     "pnl_bot": -19.77,
      "dias_seguidos": 6
     },
     {
@@ -1069,8 +1077,8 @@
      "atr_pct": 0.03520305167396377,
      "pico_piso": null,
      "estado": "aberto",
-     "preco": 97.69,
-     "pnl_bot": -9.57,
+     "preco": 97.81,
+     "pnl_bot": -9.45,
      "dias_seguidos": 6
     },
     {
@@ -1085,8 +1093,8 @@
      "atr_pct": 0.0250703311787732,
      "pico_piso": null,
      "estado": "aberto",
-     "preco": 93.45,
-     "pnl_bot": 1.05,
+     "preco": 93.31,
+     "pnl_bot": 0.21,
      "dias_seguidos": 6
     },
     {
@@ -1142,12 +1150,44 @@
      "piso": 186.02,
      "dia": "2026-12-30",
      "motivo": "PISO"
+    },
+    {
+     "sym": "FDS",
+     "entrada_em": "2026-12-29",
+     "saida_em": "2026-12-30",
+     "qty": 3.0,
+     "preco_e": 308.51,
+     "preco_s": 314.37,
+     "pnl_real": 17.58,
+     "stop": null,
+     "atr_pct": null,
+     "pico_piso": null,
+     "estado": "aberto",
+     "preco": 312.94,
+     "pnl_bot": 13.31,
+     "dias_seguidos": 0
+    },
+    {
+     "sym": "FDS",
+     "entrada_em": "2026-12-29",
+     "saida_em": "2026-12-30",
+     "qty": 0.07332015099999989,
+     "preco_e": 308.51,
+     "preco_s": 314.37,
+     "pnl_real": 0.43,
+     "stop": null,
+     "atr_pct": null,
+     "pico_piso": null,
+     "estado": "aberto",
+     "preco": 312.94,
+     "pnl_bot": 0.33,
+     "dias_seguidos": 0
     }
    ]
   },
-  "realizado_usd": -313.43,
-  "realizado_fifo": -312.88,
-  "win_rate_pct": 50
+  "realizado_usd": -295.22,
+  "realizado_fifo": -294.87,
+  "win_rate_pct": 53
  },
  "estrategia": null
 }
